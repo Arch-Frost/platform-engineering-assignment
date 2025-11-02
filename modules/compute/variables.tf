@@ -1,9 +1,18 @@
 variable "subnet_ids" { type = list(string) }
 variable "app_sg_id" { type = string }
-variable "instance_type" { type = string, default = "t3.micro" }
+variable "instance_type" { 
+    type = string
+    default = "t3.micro" 
+    }
 variable "ami" { type = string }
-variable "desired_count" { type = number, default = 1 }
-variable "name_prefix" { type = string, default = "tf-mini" }
+variable "desired_count" { 
+    type = number
+    default = 1 
+    }
+variable "name_prefix" { 
+    type = string
+    default = "tf-mini" 
+    }
 
 # validation
 variable "desired_count" {
