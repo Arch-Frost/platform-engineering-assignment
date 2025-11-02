@@ -1,1 +1,13 @@
-// placeholder for terraform.tfvars.example
+# terraform.tfvars.example
+aws_region = "us-east-1"
+name_prefix = "tf-mini"
+vpc_cidr = "10.0.0.0/16"
+azs = ["us-east-1a","us-east-1b"]
+public_subnet_cidrs = ["10.0.1.0/24","10.0.2.0/24"]
+admin_cidr_blocks = ["<your-ip>/32"]
+instance_type = "t3.micro"
+desired_count = 1
+
+# backend (if you won't provide backend via CLI)
+# backend_s3_bucket = "my-tf-state-bucket"
+# backend_dynamodb_table = "tf-state-lock"
