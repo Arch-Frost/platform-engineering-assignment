@@ -1,11 +1,3 @@
-variable "subnet_ids" { type = list(string) }
-variable "lb_sg_id" { type = string }
-variable "target_instance_ids" { type = list(string) }
-variable "name_prefix" { 
-    type = string
-    default = "tf-mini" 
-    }
-
 resource "aws_lb" "alb" {
   name               = "${var.name_prefix}-alb"
   load_balancer_type = "application"

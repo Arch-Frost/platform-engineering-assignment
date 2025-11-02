@@ -1,22 +1,3 @@
-variable "subnet_ids" { type = list(string) }
-variable "app_sg_id" { type = string }
-variable "instance_type" { 
-    type = string 
-    default = "t3.micro" 
-    }
-variable "ami" { 
-    type = string
-    description = "AMI id to use" 
-    }
-variable "desired_count" { 
-    type = number
-    default = 1 
-    }
-variable "name_prefix" { 
-    type = string
-    default = "tf-mini" 
-    }
-
 resource "aws_instance" "app" {
   count         = var.desired_count
   ami           = var.ami
@@ -65,11 +46,4 @@ resource "aws_instance" "app" {
   lifecycle {
     create_before_destroy = false
   }
-}
-
-output "instance_ids" {
-  value = aws_instance.app[*].id
-}
-output "instance_private_ips" {
-  value = aws_instance.app[*].private_ip
 }

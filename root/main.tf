@@ -51,7 +51,3 @@ module "lb" {
   vpc_id = module.networking.vpc_id
   name_prefix = var.name_prefix
 }
-
-output "alb_dns" {
-  value = module.lb.alb_dns_name
-}
