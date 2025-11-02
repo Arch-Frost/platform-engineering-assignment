@@ -8,10 +8,6 @@ variable "ami" {
     type = string
     description = "AMI id to use" 
     }
-variable "desired_count" { 
-    type = number
-    default = 1 
-    }
 variable "name_prefix" { 
     type = string
     default = "tf-mini" 
